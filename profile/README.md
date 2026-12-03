@@ -38,7 +38,7 @@ flowchart LR
 ```
 
 - [`ewoks`](https://github.com/ewoks-kit/ewoks): main python API and CLI for workflow execution.
-- [`ewokscore`](https://github.com/ewoks-kit/ewokscore): runtime graph and task utilities used by [Ewoks Engines](https://ewoks.esrf.fr/en/latest/engines.html) and [Ewoks Apps](https://ewoks.esrf.fr/en/latest/tasks/index.html).
+- [`ewokscore`](https://github.com/ewoks-kit/ewokscore): runtime graph and task utilities used by [Ewoks Engines](https://ewoks.readthedocs.io/en/latest/howtoguides/engines.html) and [Ewoks Apps](https://catalog.ewoks.esrf.fr).
 
 ### Workflow Engines
 
@@ -47,7 +47,7 @@ flowchart LR
 - [`ewoksppf`](https://github.com/ewoks-kit/ewoksppf): engine that supports loops and conditional links.
 - [`ewoksorange`](https://github.com/ewoks-kit/ewoksorange): engine with a desktop graphical user interface.
 
-[Engines can be created](https://ewoks.esrf.fr/en/latest/engines.html#adding-a-new-engine-to-ewoks) by anyone.
+[Engines can be created](https://ewoks.readthedocs.io/en/latest/howtoguides/new_engine.html) by anyone.
 The `ewoks` package can discover all engines installed in the same python environment.
 
 ### Workflow Management
@@ -61,6 +61,6 @@ The `ewoks` package can discover all engines installed in the same python enviro
 
 ### Development and Operations
 
-- [`ewokssphinx`](https://github.com/ewoks-kit/ewokssphinx): Sphinx directives for [Ewoks Apps](https://ewoks.esrf.fr/en/latest/tasks/index.html) documentation.
+- [`ewokssphinx`](https://github.com/ewoks-kit/ewokssphinx): Sphinx directives for [Ewoks Apps](https://catalog.ewoks.esrf.fr) documentation.
 - [`ewokswhale`](https://github.com/ewoks-kit/ewokswhale): Ewoks docker compose application.
 - [`ewoksdraw`](https://github.com/ewoks-kit/ewoksdraw): Graphical rendering of Ewoks workflows.
